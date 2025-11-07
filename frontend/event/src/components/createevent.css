@@ -1,0 +1,97 @@
+.box-left {
+    width: 45%;
+    background: #ffffff;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+    border: 1px solid #d7d7d7;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .box-left h2{
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .box-left label {
+    margin-top: 0;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .box-left input,
+  .box-left select {
+    color: black;
+    background-color: #f6f7f9;
+    padding: 8px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #cfcfcf;
+  }
+  
+  .btn {
+    background: #6952e0;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .btn:hover {
+    background: #333;
+  }
+
+  .box-left select option:hover{
+    background: #6952e0;;
+  }
+
+  .dateandtime{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .date{
+    width: 72%;
+  }
+  .time{
+    width: 20%;
+  }
+  
+
+
+
+  
+  
+  .datetime-row {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .datetime-input {
+    flex: 1;
+    background-color: #f6f7f9;
+    border: 1px solid #d7d7d7;
+    border-radius: 6px;
+    padding: 8px;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .datetime-input:hover {
+    border-color: #6952e0;
+  }
+  
+  .datetime-input:focus {
+    outline: none;
+    border-color: #6a67ce;
+    box-shadow: 0 0 0 1px #6a67ce;
+  }
+  

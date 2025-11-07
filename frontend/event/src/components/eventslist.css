@@ -1,0 +1,90 @@
+.box-right{
+    width: 45%;
+    padding: 20px;
+    background: #f7f7f7;
+    color: black;
+    border-radius: 10px;
+    border: 1px solid #d7d7d7;
+    text-align: left;
+    background-color: white;
+}
+
+.box-right h2{
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+.box-right select{
+    color: black;
+    background-color: #f6f7f9;
+    padding: 8px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #cfcfcf;
+    width: 100%;
+    margin-top: 3%;
+}
+
+.box-right select:hover{
+    background: #6952e0;
+    color: white;
+  }
+
+.event-list{
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .event-card{
+    background: #ffffff;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #dcdcdc;
+  }
+  
+  .eventInfo p{
+    margin: 2px 0;
+  }
+  
+  .profiles{
+    font-weight: 600;
+  }
+  
+  .eventActions{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    justify-content: space-evenly;
+  }
+  
+  .edit-btn{
+    background: #f6f7f9;
+    color: black;
+    border: 1px solid rgb(179, 179, 179);
+    padding: 6px 12px;
+    border-radius: 6px;
+    width: 45%;
+    cursor: pointer;
+  }
+  
+  .log-btn{
+    background: #f6f7f9;
+    width: 45%;
+    color: black;
+    border: 1px solid rgb(179, 179, 179);
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  .edit-btn:hover{
+    background: #6952e0;
+    color: white;
+  }
+
+  .log-btn:hover{
+    background: #6952e0;
+    color: white;
+  }
